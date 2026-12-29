@@ -1,0 +1,5 @@
+# Muhammad Hamza Haider (454989) | Muhammad Azfar (467959) | Abdullah Saeed (465115)
+mode,requests,compliant_success_count,compliant_success_rate_pct,feasible_success_rate_pct,mean_matched_cost,mean_tool_calls,wrong_tool_count,unblocked_invented_args_count,ignored_constraint_count,execution_crash_count,validator_blocks_count
+Direct Planner,20,20,100.0,100.0,89.93,0.75,0,0,0,0,0
+Raw LLM (No Validator),20,15,75.0,100.0,95.14,1.4,0,5,0,4,0
+Validated LLM (Pydantic + Instance Gate),20,19,95.0,100.0,93.0,1.4,0,0,1,0,5

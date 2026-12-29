@@ -1,0 +1,21 @@
+# Secrets & environment
+.env
+**/.env
+
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Word / Office temporary lock files
+~$*
+
+# Editor / agent runtime files
+.github/modernize/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

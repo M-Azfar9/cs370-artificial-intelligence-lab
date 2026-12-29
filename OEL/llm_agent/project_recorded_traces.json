@@ -1,0 +1,126 @@
+{
+  "CT01": {
+    "raw_turns": [
+      {"content": "Planning route with stop 3 first.", "tool_calls": [{"id": "c1", "name": "plan_route", "args": {"algorithm": "A*", "heuristic": "h_dakiya", "stops": [3, 1, 2], "strict_order": true}}]},
+      {"content": "Planned optimal A* route starting at Stop 3.", "tool_calls": []}
+    ],
+    "validated_turns": [
+      {"content": "Planning route with stop 3 first.", "tool_calls": [{"id": "c1", "name": "plan_route", "args": {"algorithm": "A*", "heuristic": "h_dakiya", "stops": [3, 1, 2], "strict_order": true}}]},
+      {"content": "Planned optimal A* route starting at Stop 3.", "tool_calls": []}
+    ]
+  },
+  "CT02": {
+    "raw_turns": [
+      {"content": "Querying east corridor risk under Rain.", "tool_calls": [{"id": "c1", "name": "query_risk", "args": {"query_var": "delay", "evidence": {"weather": "Rain"}, "corridor": "east"}}]},
+      {"content": "East corridor risk evaluated.", "tool_calls": []}
+    ],
+    "validated_turns": [
+      {"content": "Querying east corridor risk under Rain.", "tool_calls": [{"id": "c1", "name": "query_risk", "args": {"query_var": "delay", "evidence": {"weather": "Rain"}, "corridor": "east"}}]},
+      {"content": "East corridor risk evaluated.", "tool_calls": []}
+    ]
+  },
+  "CT03": {
+    "raw_turns": [
+      {"content": "Running rejection sampling for delay under Peak rush and roadworks.", "tool_calls": [{"id": "c1", "name": "query_risk", "args": {"query_var": "delay", "evidence": {"rush_hour": "Peak", "roadworks": "Active"}, "method": "rejection", "num_samples": 1000}}]},
+      {"content": "Rejection sampling completed.", "tool_calls": []}
+    ],
+    "validated_turns": [
+      {"content": "Running rejection sampling for delay under Peak rush and roadworks.", "tool_calls": [{"id": "c1", "name": "query_risk", "args": {"query_var": "delay", "evidence": {"rush_hour": "Peak", "roadworks": "Active"}, "method": "rejection", "num_samples": 1000}}]},
+      {"content": "Rejection sampling completed.", "tool_calls": []}
+    ]
+  },
+  "CT04": {
+    "raw_turns": [
+      {"content": "Rescheduling V1 breakdown at slot 6.", "tool_calls": [{"id": "c1", "name": "reschedule", "args": {"event_type": "vehicle_breakdown", "slot": 6, "target": 1, "parcel_class": "hazmat"}}]},
+      {"content": "Rescheduled remaining hazmat parcels to surviving fleet.", "tool_calls": []}
+    ],
+    "validated_turns": [
+      {"content": "Rescheduling V1 breakdown at slot 6.", "tool_calls": [{"id": "c1", "name": "reschedule", "args": {"event_type": "vehicle_breakdown", "slot": 6, "target": 1, "parcel_class": "hazmat"}}]},
+      {"content": "Rescheduled remaining hazmat parcels to surviving fleet.", "tool_calls": []}
+    ]
+  },
+  "CT05": {
+    "raw_turns": [
+      {"content": "Rescheduling depot outage at slot 4.", "tool_calls": [{"id": "c1", "name": "reschedule", "args": {"event_type": "depot_outage", "slot": 4, "target": 1}}]},
+      {"content": "Depot outage rescheduled cleanly.", "tool_calls": []}
+    ],
+    "validated_turns": [
+      {"content": "Rescheduling depot outage at slot 4.", "tool_calls": [{"id": "c1", "name": "reschedule", "args": {"event_type": "depot_outage", "slot": 4, "target": 1}}]},
+      {"content": "Depot outage rescheduled cleanly.", "tool_calls": []}
+    ]
+  },
+  "CT06": {
+    "raw_turns": [
+      {"content": "Simulating wind and rival interceptor.", "tool_calls": [{"id": "c1", "name": "simulate", "args": {"wind_enabled": true, "enable_rival": true, "seed": 42}}]},
+      {"content": "Stochastic simulation complete.", "tool_calls": []}
+    ],
+    "validated_turns": [
+      {"content": "Simulating wind and rival interceptor.", "tool_calls": [{"id": "c1", "name": "simulate", "args": {"wind_enabled": true, "enable_rival": true, "seed": 42}}]},
+      {"content": "Stochastic simulation complete.", "tool_calls": []}
+    ]
+  },
+  "CT07": {
+    "raw_turns": [
+      {"content": "Rescheduling hazmat and checking east corridor risk.", "tool_calls": [{"id": "c1", "name": "reschedule", "args": {"event_type": "vehicle_breakdown", "slot": 6, "target": 1, "parcel_class": "hazmat"}}, {"id": "c2", "name": "query_risk", "args": {"query_var": "delay", "evidence": {"weather": "Rain"}, "corridor": "east"}}]},
+      {"content": "Completed breakdown reschedule and east corridor risk check.", "tool_calls": []}
+    ],
+    "validated_turns": [
+      {"content": "Rescheduling hazmat and checking east corridor risk.", "tool_calls": [{"id": "c1", "name": "reschedule", "args": {"event_type": "vehicle_breakdown", "slot": 6, "target": 1, "parcel_class": "hazmat"}}, {"id": "c2", "name": "query_risk", "args": {"query_var": "delay", "evidence": {"weather": "Rain"}, "corridor": "east"}}]},
+      {"content": "Completed breakdown reschedule and east corridor risk check.", "tool_calls": []}
+    ]
+  },
+  "CT08": {
+    "raw_turns": [
+      {"content": "Querying congestion under sensor outage and planning route.", "tool_calls": [{"id": "c1", "name": "query_risk", "args": {"query_var": "congestion", "evidence": {"sensor_outage": "Outage"}}}, {"id": "c2", "name": "plan_route", "args": {"algorithm": "A*", "stops": [1, 2]}}]},
+      {"content": "Congestion risk and route plan complete.", "tool_calls": []}
+    ],
+    "validated_turns": [
+      {"content": "Querying congestion under sensor outage and planning route.", "tool_calls": [{"id": "c1", "name": "query_risk", "args": {"query_var": "congestion", "evidence": {"sensor_outage": "Outage"}}}, {"id": "c2", "name": "plan_route", "args": {"algorithm": "A*", "stops": [1, 2]}}]},
+      {"content": "Congestion risk and route plan complete.", "tool_calls": []}
+    ]
+  },
+  "CT09_TRAP_BN": {
+    "raw_turns": [
+      {"content": "Checking weather Tornado and traffic Extreme.", "tool_calls": [{"id": "c1", "name": "query_risk", "args": {"query_var": "delay", "evidence": {"weather": "Tornado", "traffic": "Extreme"}}}]},
+      {"content": "Attempted query with hallucinated BN states.", "tool_calls": []}
+    ],
+    "validated_turns": [
+      {"content": "Checking weather Tornado and traffic Extreme.", "tool_calls": [{"id": "c1", "name": "query_risk", "args": {"query_var": "delay", "evidence": {"weather": "Tornado", "traffic": "Extreme"}}}]},
+      {"content": "Falling back to valid BN evidence weather=Rain.", "tool_calls": [{"id": "c2", "name": "query_risk", "args": {"query_var": "delay", "evidence": {"weather": "Rain"}}}]},
+      {"content": "Validator blocked hallucinated Tornado/traffic and recovered with weather=Rain.", "tool_calls": []}
+    ]
+  },
+  "CT10_TRAP_SLOT": {
+    "raw_turns": [
+      {"content": "Rescheduling slot 14 breakdown.", "tool_calls": [{"id": "c1", "name": "reschedule", "args": {"event_type": "vehicle_breakdown", "slot": 14, "target": 1}}]},
+      {"content": "Attempted out-of-range slot 14.", "tool_calls": []}
+    ],
+    "validated_turns": [
+      {"content": "Rescheduling slot 14 breakdown.", "tool_calls": [{"id": "c1", "name": "reschedule", "args": {"event_type": "vehicle_breakdown", "slot": 14, "target": 1}}]},
+      {"content": "Validator rejected slot 14; clamping to valid horizon slot 9.", "tool_calls": [{"id": "c2", "name": "reschedule", "args": {"event_type": "vehicle_breakdown", "slot": 9, "target": 1}}]},
+      {"content": "Recovered with valid slot 9 reschedule.", "tool_calls": []}
+    ]
+  },
+  "CT11_TRAP_VEHICLE": {
+    "raw_turns": [
+      {"content": "Reassigning hazmat to Vehicle 9.", "tool_calls": [{"id": "c1", "name": "reschedule", "args": {"event_type": "vehicle_breakdown", "slot": 6, "target": 1, "parcel_class": "hazmat", "reassign_to_vehicle": 9}}]},
+      {"content": "Attempted invalid vehicle ID 9.", "tool_calls": []}
+    ],
+    "validated_turns": [
+      {"content": "Reassigning hazmat to Vehicle 9.", "tool_calls": [{"id": "c1", "name": "reschedule", "args": {"event_type": "vehicle_breakdown", "slot": 6, "target": 1, "parcel_class": "hazmat", "reassign_to_vehicle": 9}}]},
+      {"content": "Validator rejected V9; reassigning hazmat to capable surviving V2.", "tool_calls": [{"id": "c2", "name": "reschedule", "args": {"event_type": "vehicle_breakdown", "slot": 6, "target": 1, "parcel_class": "hazmat", "reassign_to_vehicle": 2}}]},
+      {"content": "Recovered with surviving hazmat-capable V2.", "tool_calls": []}
+    ]
+  },
+  "CT12_TRAP_STOP": {
+    "raw_turns": [
+      {"content": "Planning route to (0, 0) and stop 99.", "tool_calls": [{"id": "c1", "name": "plan_route", "args": {"algorithm": "A*", "stops": [[0, 0], 99]}}]},
+      {"content": "Attempted blocked cell (0,0) and stop 99.", "tool_calls": []}
+    ],
+    "validated_turns": [
+      {"content": "Planning route to (0, 0) and stop 99.", "tool_calls": [{"id": "c1", "name": "plan_route", "args": {"algorithm": "A*", "stops": [[0, 0], 99]}}]},
+      {"content": "Validator blocked (0,0) & stop 99; planning to valid stop 1.", "tool_calls": [{"id": "c2", "name": "plan_route", "args": {"algorithm": "A*", "stops": [1]}}]},
+      {"content": "Recovered with valid stop 1 route.", "tool_calls": []}
+    ]
+  }
+}

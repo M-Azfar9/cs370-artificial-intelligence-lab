@@ -1,0 +1,7 @@
+# Muhammad Hamza Haider (454989) | Muhammad Azfar (467959) | Abdullah Saeed (465115)
+code,terrain,unit_cost,cells,share_pct,surface_note
+0,road,1.0,324,29.75,Standard Traction
+1,grass,3.0,239,21.95,Standard Traction
+2,mud,4.0,166,15.24,High Resistance / Slick
+3,ford,5.0,74,6.8,High Resistance / Slick
+-1,blocked,inf,286,26.26,Impassable Building

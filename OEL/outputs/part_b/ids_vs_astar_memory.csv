@@ -1,0 +1,5 @@
+# Muhammad Hamza Haider (454989) | Muhammad Azfar (467959) | Abdullah Saeed (465115)
+algorithm,memory_limit_kb,success,total_cost,nodes_expanded,peak_memory_kb,failure_reason
+UCS,20.0,False,,77,20.45,memory_limit_exceeded
+A* (h_manhattan),20.0,False,,50,20.23,memory_limit_exceeded
+IDS (O(d) stack),20.0,True,32.0,14445,15.12,ok

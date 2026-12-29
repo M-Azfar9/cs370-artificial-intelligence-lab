@@ -1,0 +1,6 @@
+# Muhammad Hamza Haider (454989) | Muhammad Azfar (467959) | Abdullah Saeed (465115)
+workload,parcels,solver,solved,timed_out,violations,assignments_tried,backtracks,runtime_ms
+Daily (35),35,Backtracking (MRV+FC),True,False,0,35,0,3572.87
+Daily (35),35,Min-Conflicts,True,False,0,35,0,1346.61
+Stress-Test (139),139,Backtracking (MRV+FC),False,True,71,68,68,6188.82
+Stress-Test (139),139,Min-Conflicts,True,False,0,3769,0,14659.9

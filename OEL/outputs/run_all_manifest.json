@@ -1,0 +1,51 @@
+{
+  "stamp": "Muhammad Hamza Haider (454989) | Muhammad Azfar (467959) | Abdullah Saeed (465115)",
+  "instance_id": "de0537b9",
+  "grid_size": 33,
+  "slip_probability": 0.22,
+  "wind_probability": 0.15,
+  "toll_budget": 8,
+  "tolls_enabled": true,
+  "wind_enabled": true,
+  "third_twist_enabled": false,
+  "num_scenarios": 30,
+  "num_games": 30,
+  "live_llm": false,
+  "total_runtime_s": 259.21,
+  "parts": [
+    {
+      "part": "Task 2",
+      "description": "Fleet Scheduling CSP (Daily 35 vs Stress 139)",
+      "runtime_s": 33.54,
+      "status": "OK",
+      "key_metric": "Stress Min-Conflicts solved=True",
+      "primary_artifact": "outputs\\project\\task2\\task2_csp_comparison.png"
+    },
+    {
+      "part": "Task 3",
+      "description": "Bayesian Risk BN, Explaining Away & Risk-Aware A*",
+      "runtime_s": 1.25,
+      "status": "OK",
+      "key_metric": "Detour cost 25.0 -> 50.2",
+      "primary_artifact": "outputs\\project\\task3\\task3_risk_inference.png"
+    },
+    {
+      "part": "Task 4 (Dispatcher)",
+      "description": "4-Tool Control Tower LLM Dispatcher (12 Requests)",
+      "runtime_s": 19.76,
+      "status": "OK",
+      "key_metric": "Raw=8/12 -> Validated=12/12",
+      "primary_artifact": "outputs\\project\\task4\\task4_dispatcher_audit.csv"
+    },
+    {
+      "part": "Task 4 (Control Tower)",
+      "description": "15-Day C0 vs C1 vs C2 Benchmark (95% CIs)",
+      "runtime_s": 204.62,
+      "status": "OK",
+      "key_metric": "C2 On-Time=100.0% [100.0%, 100.0%]",
+      "primary_artifact": "outputs\\project\\task4\\task4_c0_c1_c2_ci.png"
+    }
+  ],
+  "summary_csv": "outputs\\run_all_summary.csv",
+  "summary_md": "outputs\\run_all_summary.md"
+}

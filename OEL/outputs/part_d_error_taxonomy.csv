@@ -1,0 +1,6 @@
+# Muhammad Hamza Haider (454989) | Muhammad Azfar (467959) | Abdullah Saeed (465115)
+failure_category,raw_llm_count,validated_llm_count,validator_interceptions,affected_requests_raw
+Wrong Tool Selection,0,0,0,
+Invented / Out-of-Bounds / Blocked Args,5,0,5,"R14, R16, R17, R19, R20"
+Ignored Constraint (Algo / Terrain / Stops / Budget),0,1,0,
+Unhandled Execution Crash,4,0,5,"R14, R17, R19, R20"
